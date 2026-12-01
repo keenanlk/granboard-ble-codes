@@ -7,8 +7,8 @@
     "serve": "tsc && npx serve ."
   },
   "devDependencies": {
-    "@types/web-bluetooth": "^0.0.21",
-    "serve": "^14.0.0",
+    "@types/web-bluetooth": "^0.0.22",
+    "serve": "^14.2.8",
     "typescript": "^5.0.0"
   }
 }
